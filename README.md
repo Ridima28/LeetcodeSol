@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Ridima28/LeetcodeSol/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Ridima28/LeetcodeSol/tree/master/0567-permutation-in-string) |
 | [0726-number-of-atoms](https://github.com/Ridima28/LeetcodeSol/tree/master/0726-number-of-atoms) |
+| [1079-letter-tile-possibilities](https://github.com/Ridima28/LeetcodeSol/tree/master/1079-letter-tile-possibilities) |
 | [2306-naming-a-company](https://github.com/Ridima28/LeetcodeSol/tree/master/2306-naming-a-company) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Ridima28/LeetcodeSol/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ridima28/LeetcodeSol/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Ridima28/LeetcodeSol/tree/master/0567-permutation-in-string) |
 | [0606-construct-string-from-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/0606-construct-string-from-binary-tree) |
 | [0726-number-of-atoms](https://github.com/Ridima28/LeetcodeSol/tree/master/0726-number-of-atoms) |
+| [1079-letter-tile-possibilities](https://github.com/Ridima28/LeetcodeSol/tree/master/1079-letter-tile-possibilities) |
 | [2306-naming-a-company](https://github.com/Ridima28/LeetcodeSol/tree/master/2306-naming-a-company) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Ridima28/LeetcodeSol/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ridima28/LeetcodeSol/tree/master/3884-first-matching-character-from-both-ends) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Ridima28/LeetcodeSol/tree/master/0229-majority-element-ii) |
+| [1079-letter-tile-possibilities](https://github.com/Ridima28/LeetcodeSol/tree/master/1079-letter-tile-possibilities) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -289,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Ridima28/LeetcodeSol/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [1079-letter-tile-possibilities](https://github.com/Ridima28/LeetcodeSol/tree/master/1079-letter-tile-possibilities) |
 <!---LeetCode Topics End-->
