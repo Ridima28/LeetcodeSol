@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/0662-maximum-width-of-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/1609-even-odd-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Ridima28/LeetcodeSol/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/Ridima28/LeetcodeSol/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Ridima28/LeetcodeSol/tree/master/0938-range-sum-of-bst) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/Ridima28/LeetcodeSol/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Ridima28/LeetcodeSol/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Ridima28/LeetcodeSol/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -309,4 +311,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1079-letter-tile-possibilities](https://github.com/Ridima28/LeetcodeSol/tree/master/1079-letter-tile-possibilities) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Ridima28/LeetcodeSol/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Ridima28/LeetcodeSol/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
